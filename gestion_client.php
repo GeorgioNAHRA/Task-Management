@@ -238,27 +238,6 @@ if (isset($_POST['supprimer_projet'])) {
                     </tbody>
                 </table>
             </div>
-
-            <div class="projects-table">
-                <h2>Projets en cours</h2>
-                <table>
-                    <thead>
-                        <tr>
-                            <th>ID</th>
-                            <th>Nom</th>
-                            <th>Description</th>
-                            <th>Durée</th>
-                            <th>Statut</th>
-                            <th>Budget</th>
-                            <th>Gérer</th>
-                            <th>Action</th>
-                        </tr>
-                    </thead>
-                    <tbody id="ongoing-projects">
-                        <?php afficherProjetsEnCours($conn); ?>
-                    </tbody>
-                </table>
-            </div>
         </div>
     </section>
 
